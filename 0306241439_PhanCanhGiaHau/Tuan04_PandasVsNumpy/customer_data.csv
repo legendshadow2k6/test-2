@@ -1,0 +1,13 @@
+﻿ID,Tên KH,Tuổi,Lương,Giới tính,Thành phố,SĐT,Trạng thái
+1,An,25,8,Nam,Hà Nội,901234567,Active
+2,Bình,27,9,nam,Hà Nội,902345678,Active
+3,Chi,,7,Nữ,HCM,903456789,Active
+4,Dũng,26,100,Nam,HCM,904567890,Active
+5,Hạnh,24,8,Nữ,Đà Nẵng,0,Active
+6,Long,23,7,Nam,Đà Nẵng,905678901,Active
+7,Mai,22,8tr,NỮ,Hà Nội,906789012,Active
+8,Nam,NaN,8,Nam,Hà Nội,907890123,Active
+9,An,25,8,Nam,Hà Nội,901234567,Active
+10,Phúc,200,9,Nam,HCM,908901234,Active
+11,Quân,26,8,Male,HCM,,Active
+12,Trang,24,-5,Nữ,Hà Nội,900123456,Active

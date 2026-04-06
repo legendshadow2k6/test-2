@@ -1,0 +1,32 @@
+StudentID,Name,Age,Score_Math,Score_English,Score_Physics,Attendance,Grade,City,Income,Gender
+SV001,Nguyen Van A,20,8.5,7.5,9,85,Good,HCM,5000000,Nam
+SV002,Tran Thi B,19,6,8,7.5,90,Medium,HCM,8000000,N???
+SV003,Le Van C,,9,9.5,8.5,95,Excellent,Hanoi,15000000,nam
+SV004,Pham Thi D,21,150,7,6.5,80,Good,Danang,6000000,Female
+SV005,Hoang Van E,18,5.5,6,5,70,Medium,HCM,4500000,M
+SV006,Vu Thi F,22,7,,8,88,Good,HCM,7000000,nu
+SV007,Dang Van G,20,8,8.5,9,92,Good,Hanoi,12000000,Nam
+SV008,Bui Thi H,-5,4,5.5,4.5,65,Weak,Danang,3000000,N???
+SV009,Nguyen Van I,19,7.5,7,7.5,85,Medium,HCM,,nam
+SV010,Tran Van K,21,9.5,9,9.5,98,Excellent,Hanoi,20000000,Nam
+SV011,Le Thi L,20,6.5,7,6,75,Medium,Danang,5500000,Female
+SV012,Pham Van M,19,,,7,82,Medium,HCM,6500000,Nam
+SV013,Hoang Thi N,22,8,8.5,8,90,Good,HCM,9000000,F
+SV014,Vu Van O,18,5,5.5,5.5,68,Weak,Hanoi,4000000,male
+SV015,Dang Thi P,20,7.5,8,7,87,Good,Danang,7500000,N???
+SV002,Tran Thi B,19,6,8,7.5,90,Medium,HCM,8000000,N???
+SV016,Bui Van Q,21,9,8.5,9,94,Excellent,HCM,18000000,Nam
+SV017,Nguyen Thi R,19,6,6.5,6,78,Medium,  HCM  ,5800000,n???
+SV018,Tran Van S,20,7,7.5,7,83,medium,Hanoi,8500000,NAM
+SV019,Le Van T,-1,300,9,8.5,96,Excellent,Danang,25000000,Nam
+SV020,Pham Thi U,22,5.5,6,5,72,Weak,HCM,4200000,Female
+SV021,Hoang Van V,19,8.5,8,8.5,89,Good,Hanoi,10000000,m
+SV022,Vu Thi W,20,7,7.5,7,84,Good,Danang,6800000,N???
+SV023,Dang Van X,21,,8.5,9,91,Good,HCM,11000000,Nam
+SV024,Bui Thi Y,18,6.5,7,6.5,79,Medium,HCM,5300000,nu
+SV025,Nguyen Van Z,20,8,8.5,8,88,Good,Hanoi,9500000,Nam
+SV026,Tran Thi AA,19,5,5.5,5,67,Weak,Danang,3800000,N???
+SV027,Le Van BB,22,9.5,9,9.5,97,Excellent,HCM,22000000,nam
+SV028,Pham Van CC,20,7.5,7,7.5,86,Good,HCM,,Male
+SV029,Hoang Thi DD,19,6,6.5,6,77,Medium,Hanoi,6200000,F
+SV030,Vu Van EE,21,8.5,8,8.5,93,Good,Danang,13000000,Nam
